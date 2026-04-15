@@ -1,0 +1,11 @@
+header{text-align: center;}
+body{background-color:grey;}
+
+#contenido{
+        display: flex;
+}
+
+img{width: 100vh;}
+footer{background-color: black;
+        color: white;
+        text-align: center;}
